@@ -1,0 +1,38 @@
+LOGOS NO SITE
+=============
+
+CABEÇALHO (logo horizontal com hexágono e "plastinovo"):
+   Coloque o arquivo do logo (ex.: logo_plastinovo.jpg) nesta pasta com o nome:
+   logo-plastinovo.jpg
+   O cabeçalho do site usará esse arquivo. Se não existir, será usado o logo do PDF abaixo.
+
+LOGO OFICIAL (PDF) – Hero e rodapé
+----------------------------------
+O site já está configurado para exibir o arquivo:
+
+   logo-oficial.png
+
+na pasta "assets" (esta pasta). Quando esse arquivo existir, o logo do PDF
+será mostrado no cabeçalho, no hero e no rodapé.
+
+OPÇÃO 1 – Exportar manualmente (qualquer computador)
+-----------------------------------------------------
+1. Abra o arquivo "logo oficial PLASTINOVO.pdf" (na pasta Plastinovo).
+2. Exporte ou imprima apenas a primeira página como imagem:
+   - No Adobe Acrobat: Arquivo > Exportar > Imagem > PNG
+   - No navegador (Chrome/Edge): abra o PDF, imprima e escolha "Salvar como PDF"
+     ou use uma extensão para exportar como imagem
+   - Ou use um site como smallpdf.com: PDF para JPG/PNG
+3. Salve a imagem com o nome exato:  logo-oficial.png
+4. Coloque o arquivo nesta pasta:  Plastinovo\site\assets\
+
+OPÇÃO 2 – Script Python (se tiver Python instalado)
+-----------------------------------------------------
+1. Instale PyMuPDF:  pip install pymupdf
+2. No Prompt de Comando ou PowerShell, vá até a pasta do site:
+   cd "C:\Users\bravo\OneDrive\Área de Trabalho\Plastinovo\site"
+3. Execute:  python extract_logo.py
+4. O arquivo logo-oficial.png será criado em site\assets\
+
+Enquanto logo-oficial.png não existir, o site continua mostrando o logo
+alternativo (ícone SVG).
